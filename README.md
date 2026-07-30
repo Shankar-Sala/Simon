@@ -123,24 +123,18 @@ Open <code>index.html</code> in your browser.
 <ul>
   <li>
     GitHub:
-    <a href="https://github.com/Shankar-Sala" target="_blank">
-      https://github.com/Shankar-Sala
+    <a href="https://github.com/shankarsala" target="_blank">
+      https://github.com/shankarsala
     </a>
   </li>
 
   <li>
     LinkedIn:
-    <a href="https://www.linkedin.com/in/shankar-sala/" target="_blank">
-      https://www.linkedin.com/in/shankar-sala/
+    <a href="https://www.linkedin.com/in/shankarsala/" target="_blank">
+      https://www.linkedin.com/in/shankarsala/
     </a>
   </li>
 
-  <li>
-    Twitter/X:
-    <a href="https://x.com/Shankar_WebDev" target="_blank">
-      https://x.com/Shankar_WebDev
-    </a>
-  </li>
 </ul>
 
 <hr>
