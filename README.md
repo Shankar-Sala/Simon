@@ -99,7 +99,7 @@ Simon-Says-Game/
 <h3>1️⃣ Clone the Repository</h3>
 
 <pre>
-git clone https://github.com/Shankar-Sala/simon-says-game.git
+git clone https://github.com/shankarSala/simon-says-game.git
 </pre>
 
 <h3>2️⃣ Open Project Folder</h3>
